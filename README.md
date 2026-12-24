@@ -1,5 +1,40 @@
-# SIMPUL TERAKHIR
+<!-- yowanda-polish:start -->
+<div align="center">
 
+# 🎮 Simpul Terakhir
+
+### Game cerita horor interaktif — 5 karakter dengan profil mendalam, 25 ending, 3 difficulty. Bahasa Indonesia.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2800&pause=900&color=8957E5&center=true&vCenter=true&width=720&lines=Game+cerita+horor+interaktif+%E2%80%94+5+karakter+dengan+profil+mendalam%2C+25%E2%80%A6;Game+%C2%B7+JavaScript;Built+by+%40yowanda" alt="Project typing banner" />
+
+<br/>
+
+![Stack: JavaScript](https://img.shields.io/badge/Stack-JavaScript-8957e5?style=for-the-badge&logo=javascript&logoColor=white) ![Type: Game](https://img.shields.io/badge/Type-Game-24292f?style=for-the-badge) [![Stars](https://img.shields.io/github/stars/yowanda/simpulterakhir?style=for-the-badge&color=8957e5)](https://github.com/yowanda/simpulterakhir/stargazers) [![Last commit](https://img.shields.io/github/last-commit/yowanda/simpulterakhir?style=for-the-badge&color=8957e5)](https://github.com/yowanda/simpulterakhir/commits) [![Live demo](https://img.shields.io/badge/Live-Demo-8957e5?style=for-the-badge&logo=githubpages&logoColor=white)](https://yowanda.github.io/simpulterakhir/)
+
+</div>
+
+---
+
+## ✨ At a glance
+
+| | |
+|---|---|
+| **Project** | `simpulterakhir` |
+| **Category** | 🎮 Game |
+| **Primary stack** | JavaScript |
+| **Visibility** | Public |
+| **Link** | [Open link](https://yowanda.github.io/simpulterakhir/) |
+
+<details>
+<summary><b>About this repository</b></summary>
+
+Part of [@yowanda](https://github.com/yowanda)'s game portfolio. The original project documentation is preserved below.
+
+</details>
+
+---
+
+<!-- yowanda-polish:end -->
 **Post-modern psychological horror/thriller fully interactive game — Bahasa Indonesia**
 
 > *Sepuluh tamu. Satu mansion. Tiga simpul yang harus terputus. Siapa Sang Penenun?*
@@ -728,3 +763,13 @@ Ending otomatis terpicu berdasarkan kondisi game saat ini — bukan terkunci di 
 ## Lisensi
 
 Proyek ini bersifat pribadi. Hak cipta dilindungi. by cacapaspas.
+
+---
+
+<div align="center">
+
+Built and maintained by [@yowanda](https://github.com/yowanda) · [Back to top](#readme)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2f81f7&height=70&section=footer" alt="" />
+
+</div>
